@@ -1,0 +1,1 @@
+Terryl Neal - Lab 2 - DOM and Event Handling in JavaScript 
